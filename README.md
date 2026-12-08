@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hoàng Nguyễn Đức
+# Hoàng Nguyên Đức
 
 ### Backend Software Engineer · Java / Spring Ecosystem · Microservices · DevOps
 
